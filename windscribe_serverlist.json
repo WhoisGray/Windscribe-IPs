@@ -71,19 +71,19 @@
           "link_speed": "10000",
           "nodes": [
             {
-              "hostname": "us-central-152.whiskergalaxy.com",
+              "hostname": "us-central-153.whiskergalaxy.com",
               "weight": 1,
-              "health": 5,
+              "health": 7,
               "ips": [
-                "185.238.28.32",
-                "185.238.28.33",
-                "194.0.213.154"
+                "185.238.28.48",
+                "185.238.28.49",
+                "194.0.213.155"
               ]
             },
             {
               "hostname": "us-central-154.whiskergalaxy.com",
               "weight": 1,
-              "health": 6,
+              "health": 9,
               "ips": [
                 "185.238.28.64",
                 "185.238.28.65",
@@ -91,17 +91,17 @@
               ]
             },
             {
-              "hostname": "us-central-153.whiskergalaxy.com",
+              "hostname": "us-central-152.whiskergalaxy.com",
               "weight": 1,
-              "health": 5,
+              "health": 9,
               "ips": [
-                "185.238.28.48",
-                "185.238.28.49",
-                "194.0.213.155"
+                "185.238.28.32",
+                "185.238.28.33",
+                "194.0.213.154"
               ]
             }
           ],
-          "health": 5
+          "health": 8
         },
         {
           "id": 192,
@@ -120,7 +120,7 @@
             {
               "hostname": "us-central-159.whiskergalaxy.com",
               "weight": 1,
-              "health": 3,
+              "health": 4,
               "ips": [
                 "2.56.188.242",
                 "45.149.174.0",
@@ -128,27 +128,27 @@
               ]
             },
             {
-              "hostname": "us-central-161.whiskergalaxy.com",
-              "weight": 1,
-              "health": 3,
-              "ips": [
-                "2.56.188.240",
-                "45.149.174.32",
-                "45.149.174.33"
-              ]
-            },
-            {
               "hostname": "us-central-160.whiskergalaxy.com",
               "weight": 1,
-              "health": 2,
+              "health": 3,
               "ips": [
                 "2.56.188.241",
                 "45.149.174.16",
                 "45.149.174.17"
               ]
+            },
+            {
+              "hostname": "us-central-161.whiskergalaxy.com",
+              "weight": 1,
+              "health": 5,
+              "ips": [
+                "2.56.188.240",
+                "45.149.174.32",
+                "45.149.174.33"
+              ]
             }
           ],
-          "health": 3
+          "health": 4
         },
         {
           "id": 331,
@@ -281,7 +281,7 @@
             {
               "hostname": "us-east-158.whiskergalaxy.com",
               "weight": 1,
-              "health": 7,
+              "health": 8,
               "ips": [
                 "135.136.3.34",
                 "135.136.3.35",
@@ -291,7 +291,7 @@
             {
               "hostname": "us-east-159.whiskergalaxy.com",
               "weight": 1,
-              "health": 5,
+              "health": 8,
               "ips": [
                 "135.136.3.98",
                 "135.136.3.99",
@@ -299,7 +299,7 @@
               ]
             }
           ],
-          "health": 6
+          "health": 8
         },
         {
           "id": 140,
@@ -318,7 +318,7 @@
             {
               "hostname": "us-east-155.whiskergalaxy.com",
               "weight": 1,
-              "health": 3,
+              "health": 4,
               "ips": [
                 "135.136.5.66",
                 "135.136.5.67",
@@ -328,7 +328,7 @@
             {
               "hostname": "us-east-162.whiskergalaxy.com",
               "weight": 1,
-              "health": 2,
+              "health": 3,
               "ips": [
                 "135.136.5.98",
                 "135.136.5.99",
@@ -336,7 +336,7 @@
               ]
             }
           ],
-          "health": 3
+          "health": 4
         },
         {
           "id": 146,
@@ -381,6 +381,16 @@
           "link_speed": "10000",
           "nodes": [
             {
+              "hostname": "us-east-189.whiskergalaxy.com",
+              "weight": 1,
+              "health": 3,
+              "ips": [
+                "23.82.138.30",
+                "23.108.49.17",
+                "23.108.49.18"
+              ]
+            },
+            {
               "hostname": "us-east-188.whiskergalaxy.com",
               "weight": 1,
               "health": 3,
@@ -388,16 +398,6 @@
                 "23.82.138.110",
                 "23.108.49.33",
                 "23.108.49.34"
-              ]
-            },
-            {
-              "hostname": "us-east-189.whiskergalaxy.com",
-              "weight": 1,
-              "health": 2,
-              "ips": [
-                "23.82.138.30",
-                "23.108.49.17",
-                "23.108.49.18"
               ]
             }
           ],
@@ -558,16 +558,6 @@
           "link_speed": "10000",
           "nodes": [
             {
-              "hostname": "us-east-146.whiskergalaxy.com",
-              "weight": 1,
-              "health": 3,
-              "ips": [
-                "149.102.226.97",
-                "149.102.226.98",
-                "149.102.226.99"
-              ]
-            },
-            {
               "hostname": "us-east-147.whiskergalaxy.com",
               "weight": 1,
               "health": 3,
@@ -576,9 +566,19 @@
                 "149.102.226.111",
                 "149.102.226.112"
               ]
+            },
+            {
+              "hostname": "us-east-146.whiskergalaxy.com",
+              "weight": 1,
+              "health": 4,
+              "ips": [
+                "149.102.226.97",
+                "149.102.226.98",
+                "149.102.226.99"
+              ]
             }
           ],
-          "health": 3
+          "health": 4
         },
         {
           "id": 388,
@@ -751,27 +751,27 @@
           "link_speed": "10000",
           "nodes": [
             {
-              "hostname": "us-west-095.whiskergalaxy.com",
-              "weight": 1,
-              "health": 5,
-              "ips": [
-                "38.95.111.162",
-                "38.95.111.163",
-                "38.95.111.164"
-              ]
-            },
-            {
               "hostname": "us-west-094.whiskergalaxy.com",
               "weight": 1,
-              "health": 4,
+              "health": 6,
               "ips": [
                 "38.95.111.130",
                 "38.95.111.131",
                 "38.95.111.132"
               ]
+            },
+            {
+              "hostname": "us-west-095.whiskergalaxy.com",
+              "weight": 1,
+              "health": 6,
+              "ips": [
+                "38.95.111.162",
+                "38.95.111.163",
+                "38.95.111.164"
+              ]
             }
           ],
-          "health": 5
+          "health": 6
         },
         {
           "id": 182,
@@ -832,7 +832,7 @@
             {
               "hostname": "us-west-084.whiskergalaxy.com",
               "weight": 1,
-              "health": 3,
+              "health": 4,
               "ips": [
                 "198.54.131.211",
                 "198.54.131.212",
@@ -840,7 +840,7 @@
               ]
             }
           ],
-          "health": 3
+          "health": 4
         },
         {
           "id": 302,
@@ -986,7 +986,7 @@
             {
               "hostname": "ca-038.whiskergalaxy.com",
               "weight": 1,
-              "health": 4,
+              "health": 3,
               "ips": [
                 "198.44.157.43",
                 "198.44.157.44",
@@ -994,7 +994,7 @@
               ]
             }
           ],
-          "health": 4
+          "health": 3
         },
         {
           "id": 197,
@@ -1011,6 +1011,16 @@
           "link_speed": "10000",
           "nodes": [
             {
+              "hostname": "ca-059.whiskergalaxy.com",
+              "weight": 1,
+              "health": 2,
+              "ips": [
+                "149.88.98.177",
+                "149.88.98.178",
+                "149.88.98.179"
+              ]
+            },
+            {
               "hostname": "ca-058.whiskergalaxy.com",
               "weight": 1,
               "health": 3,
@@ -1019,19 +1029,9 @@
                 "149.88.98.162",
                 "149.88.98.163"
               ]
-            },
-            {
-              "hostname": "ca-059.whiskergalaxy.com",
-              "weight": 1,
-              "health": 4,
-              "ips": [
-                "149.88.98.177",
-                "149.88.98.178",
-                "149.88.98.179"
-              ]
             }
           ],
-          "health": 4
+          "health": 3
         },
         {
           "id": 316,
@@ -1062,16 +1062,6 @@
           "link_speed": "10000",
           "nodes": [
             {
-              "hostname": "ca-067.whiskergalaxy.com",
-              "weight": 1,
-              "health": 4,
-              "ips": [
-                "198.44.142.51",
-                "198.44.142.52",
-                "198.44.142.53"
-              ]
-            },
-            {
               "hostname": "ca-065.whiskergalaxy.com",
               "weight": 1,
               "health": 4,
@@ -1080,9 +1070,19 @@
                 "198.44.142.44",
                 "198.44.142.45"
               ]
+            },
+            {
+              "hostname": "ca-067.whiskergalaxy.com",
+              "weight": 1,
+              "health": 5,
+              "ips": [
+                "198.44.142.51",
+                "198.44.142.52",
+                "198.44.142.53"
+              ]
             }
           ],
-          "health": 4
+          "health": 5
         },
         {
           "id": 386,
@@ -1142,6 +1142,16 @@
           "link_speed": "10000",
           "nodes": [
             {
+              "hostname": "ca-west-030.whiskergalaxy.com",
+              "weight": 1,
+              "health": 3,
+              "ips": [
+                "95.173.219.1",
+                "95.173.219.2",
+                "95.173.219.3"
+              ]
+            },
+            {
               "hostname": "ca-west-029.whiskergalaxy.com",
               "weight": 1,
               "health": 2,
@@ -1150,19 +1160,9 @@
                 "95.173.219.15",
                 "95.173.219.16"
               ]
-            },
-            {
-              "hostname": "ca-west-030.whiskergalaxy.com",
-              "weight": 1,
-              "health": 2,
-              "ips": [
-                "95.173.219.1",
-                "95.173.219.2",
-                "95.173.219.3"
-              ]
             }
           ],
-          "health": 2
+          "health": 3
         },
         {
           "id": 439,
@@ -1588,7 +1588,7 @@
             {
               "hostname": "fr-032.whiskergalaxy.com",
               "weight": 2,
-              "health": 4,
+              "health": 6,
               "ips": [
                 "146.70.253.130",
                 "146.70.253.131",
@@ -1598,7 +1598,7 @@
             {
               "hostname": "fr-033.whiskergalaxy.com",
               "weight": 1,
-              "health": 1,
+              "health": 3,
               "ips": [
                 "37.120.158.226",
                 "37.120.158.227",
@@ -1606,27 +1606,27 @@
               ]
             },
             {
-              "hostname": "fr-034.whiskergalaxy.com",
-              "weight": 2,
-              "health": 2,
-              "ips": [
-                "37.120.158.194",
-                "37.120.158.195",
-                "37.120.158.196"
-              ]
-            },
-            {
               "hostname": "fr-036.whiskergalaxy.com",
               "weight": 1,
-              "health": 1,
+              "health": 3,
               "ips": [
                 "135.136.60.34",
                 "135.136.60.35",
                 "135.136.60.36"
               ]
+            },
+            {
+              "hostname": "fr-034.whiskergalaxy.com",
+              "weight": 2,
+              "health": 5,
+              "ips": [
+                "37.120.158.194",
+                "37.120.158.195",
+                "37.120.158.196"
+              ]
             }
           ],
-          "health": 2
+          "health": 4
         },
         {
           "id": 342,
@@ -1645,7 +1645,7 @@
             {
               "hostname": "fr-017.whiskergalaxy.com",
               "weight": 1,
-              "health": 3,
+              "health": 7,
               "ips": [
                 "84.17.43.225",
                 "84.17.43.226",
@@ -1655,7 +1655,7 @@
             {
               "hostname": "fr-023.whiskergalaxy.com",
               "weight": 1,
-              "health": 3,
+              "health": 6,
               "ips": [
                 "138.199.47.193",
                 "138.199.47.194",
@@ -1663,7 +1663,7 @@
               ]
             }
           ],
-          "health": 3
+          "health": 7
         },
         {
           "id": 411,
@@ -1723,16 +1723,6 @@
           "link_speed": "10000",
           "nodes": [
             {
-              "hostname": "de-040.whiskergalaxy.com",
-              "weight": 1,
-              "health": 3,
-              "ips": [
-                "146.70.62.66",
-                "146.70.62.67",
-                "146.70.62.68"
-              ]
-            },
-            {
               "hostname": "de-038.whiskergalaxy.com",
               "weight": 1,
               "health": 5,
@@ -1743,9 +1733,19 @@
               ]
             },
             {
+              "hostname": "de-040.whiskergalaxy.com",
+              "weight": 1,
+              "health": 10,
+              "ips": [
+                "146.70.62.66",
+                "146.70.62.67",
+                "146.70.62.68"
+              ]
+            },
+            {
               "hostname": "de-041.whiskergalaxy.com",
               "weight": 1,
-              "health": 4,
+              "health": 12,
               "ips": [
                 "135.136.0.34",
                 "135.136.0.35",
@@ -1753,7 +1753,7 @@
               ]
             }
           ],
-          "health": 4
+          "health": 9
         },
         {
           "id": 228,
@@ -1770,27 +1770,27 @@
           "link_speed": "10000",
           "nodes": [
             {
-              "hostname": "de-036.whiskergalaxy.com",
-              "weight": 1,
-              "health": 4,
-              "ips": [
-                "84.233.195.33",
-                "84.233.195.34",
-                "84.233.195.35"
-              ]
-            },
-            {
               "hostname": "de-037.whiskergalaxy.com",
               "weight": 1,
-              "health": 5,
+              "health": 14,
               "ips": [
                 "84.233.195.46",
                 "84.233.195.47",
                 "84.233.195.48"
               ]
+            },
+            {
+              "hostname": "de-036.whiskergalaxy.com",
+              "weight": 1,
+              "health": 14,
+              "ips": [
+                "84.233.195.33",
+                "84.233.195.34",
+                "84.233.195.35"
+              ]
             }
           ],
-          "health": 5
+          "health": 14
         },
         {
           "id": 449,
@@ -2201,27 +2201,27 @@
           "link_speed": "10000",
           "nodes": [
             {
-              "hostname": "nl-046.whiskergalaxy.com",
-              "weight": 1,
-              "health": 3,
-              "ips": [
-                "185.212.171.162",
-                "185.212.171.163",
-                "185.212.171.164"
-              ]
-            },
-            {
               "hostname": "nl-047.whiskergalaxy.com",
               "weight": 1,
-              "health": 2,
+              "health": 5,
               "ips": [
                 "185.212.171.66",
                 "185.212.171.67",
                 "185.212.171.68"
               ]
+            },
+            {
+              "hostname": "nl-046.whiskergalaxy.com",
+              "weight": 1,
+              "health": 6,
+              "ips": [
+                "185.212.171.162",
+                "185.212.171.163",
+                "185.212.171.164"
+              ]
             }
           ],
-          "health": 3
+          "health": 6
         },
         {
           "id": 193,
@@ -2238,27 +2238,27 @@
           "link_speed": "10000",
           "nodes": [
             {
-              "hostname": "nl-024.whiskergalaxy.com",
-              "weight": 1,
-              "health": 3,
-              "ips": [
-                "169.150.196.221",
-                "169.150.196.222",
-                "169.150.196.223"
-              ]
-            },
-            {
               "hostname": "nl-025.whiskergalaxy.com",
               "weight": 1,
-              "health": 3,
+              "health": 5,
               "ips": [
                 "169.150.196.193",
                 "169.150.196.194",
                 "169.150.196.195"
               ]
+            },
+            {
+              "hostname": "nl-024.whiskergalaxy.com",
+              "weight": 1,
+              "health": 4,
+              "ips": [
+                "169.150.196.221",
+                "169.150.196.222",
+                "169.150.196.223"
+              ]
             }
           ],
-          "health": 3
+          "health": 5
         },
         {
           "id": 466,
@@ -2348,7 +2348,7 @@
             {
               "hostname": "no-016.whiskergalaxy.com",
               "weight": 1,
-              "health": 2,
+              "health": 5,
               "ips": [
                 "130.195.211.18",
                 "130.195.211.19",
@@ -2356,19 +2356,9 @@
               ]
             },
             {
-              "hostname": "no-014.whiskergalaxy.com",
-              "weight": 1,
-              "health": 3,
-              "ips": [
-                "146.70.219.242",
-                "146.70.219.243",
-                "146.70.219.244"
-              ]
-            },
-            {
               "hostname": "no-017.whiskergalaxy.com",
               "weight": 1,
-              "health": 2,
+              "health": 5,
               "ips": [
                 "146.70.219.226",
                 "146.70.219.227",
@@ -2378,15 +2368,25 @@
             {
               "hostname": "no-015.whiskergalaxy.com",
               "weight": 1,
-              "health": 2,
+              "health": 5,
               "ips": [
                 "130.195.211.2",
                 "130.195.211.3",
                 "130.195.211.4"
               ]
+            },
+            {
+              "hostname": "no-014.whiskergalaxy.com",
+              "weight": 1,
+              "health": 5,
+              "ips": [
+                "146.70.219.242",
+                "146.70.219.243",
+                "146.70.219.244"
+              ]
             }
           ],
-          "health": 2
+          "health": 5
         },
         {
           "id": 433,
@@ -2518,7 +2518,7 @@
             {
               "hostname": "ro-018.whiskergalaxy.com",
               "weight": 1,
-              "health": 4,
+              "health": 7,
               "ips": [
                 "91.207.103.194",
                 "91.207.103.195",
@@ -2526,29 +2526,9 @@
               ]
             },
             {
-              "hostname": "ro-019.whiskergalaxy.com",
-              "weight": 1,
-              "health": 3,
-              "ips": [
-                "185.144.82.2",
-                "185.144.82.3",
-                "185.144.82.4"
-              ]
-            },
-            {
-              "hostname": "ro-023.whiskergalaxy.com",
-              "weight": 1,
-              "health": 3,
-              "ips": [
-                "66.234.147.226",
-                "66.234.147.227",
-                "66.234.147.228"
-              ]
-            },
-            {
               "hostname": "ro-024.whiskergalaxy.com",
               "weight": 1,
-              "health": 3,
+              "health": 6,
               "ips": [
                 "66.234.147.194",
                 "66.234.147.195",
@@ -2556,17 +2536,37 @@
               ]
             },
             {
+              "hostname": "ro-019.whiskergalaxy.com",
+              "weight": 1,
+              "health": 6,
+              "ips": [
+                "185.144.82.2",
+                "185.144.82.3",
+                "185.144.82.4"
+              ]
+            },
+            {
               "hostname": "ro-017.whiskergalaxy.com",
               "weight": 1,
-              "health": 3,
+              "health": 7,
               "ips": [
                 "185.163.110.194",
                 "185.163.110.195",
                 "185.163.110.196"
               ]
+            },
+            {
+              "hostname": "ro-023.whiskergalaxy.com",
+              "weight": 1,
+              "health": 6,
+              "ips": [
+                "66.234.147.226",
+                "66.234.147.227",
+                "66.234.147.228"
+              ]
             }
           ],
-          "health": 3
+          "health": 6
         },
         {
           "id": 430,
@@ -2767,19 +2767,9 @@
           "link_speed": "10000",
           "nodes": [
             {
-              "hostname": "ch-025.whiskergalaxy.com",
-              "weight": 1,
-              "health": 2,
-              "ips": [
-                "37.120.213.194",
-                "37.120.213.195",
-                "37.120.213.196"
-              ]
-            },
-            {
               "hostname": "ch-030.whiskergalaxy.com",
               "weight": 1,
-              "health": 2,
+              "health": 5,
               "ips": [
                 "135.136.39.194",
                 "135.136.39.195",
@@ -2787,9 +2777,19 @@
               ]
             },
             {
+              "hostname": "ch-025.whiskergalaxy.com",
+              "weight": 1,
+              "health": 4,
+              "ips": [
+                "37.120.213.194",
+                "37.120.213.195",
+                "37.120.213.196"
+              ]
+            },
+            {
               "hostname": "ch-026.whiskergalaxy.com",
               "weight": 2,
-              "health": 3,
+              "health": 7,
               "ips": [
                 "146.70.126.34",
                 "146.70.126.35",
@@ -2797,7 +2797,7 @@
               ]
             }
           ],
-          "health": 2
+          "health": 5
         },
         {
           "id": 264,
@@ -2830,7 +2830,7 @@
             {
               "hostname": "ch-028.whiskergalaxy.com",
               "weight": 1,
-              "health": 2,
+              "health": 5,
               "ips": [
                 "89.187.165.97",
                 "89.187.165.98",
@@ -2840,7 +2840,7 @@
             {
               "hostname": "ch-027.whiskergalaxy.com",
               "weight": 1,
-              "health": 2,
+              "health": 5,
               "ips": [
                 "169.150.197.162",
                 "169.150.197.163",
@@ -2848,7 +2848,7 @@
               ]
             }
           ],
-          "health": 2
+          "health": 5
         }
       ]
     },
@@ -2896,7 +2896,7 @@
             {
               "hostname": "uk-048.whiskergalaxy.com",
               "weight": 1,
-              "health": 1,
+              "health": 2,
               "ips": [
                 "37.221.113.194",
                 "37.221.113.195",
@@ -2904,27 +2904,27 @@
               ]
             },
             {
-              "hostname": "uk-049.whiskergalaxy.com",
-              "weight": 1,
-              "health": 1,
-              "ips": [
-                "37.221.113.130",
-                "37.221.113.131",
-                "37.221.113.132"
-              ]
-            },
-            {
               "hostname": "uk-050.whiskergalaxy.com",
               "weight": 1,
-              "health": 1,
+              "health": 2,
               "ips": [
                 "37.221.113.146",
                 "37.221.113.147",
                 "37.221.113.148"
               ]
+            },
+            {
+              "hostname": "uk-049.whiskergalaxy.com",
+              "weight": 1,
+              "health": 2,
+              "ips": [
+                "37.221.113.130",
+                "37.221.113.131",
+                "37.221.113.132"
+              ]
             }
           ],
-          "health": 1
+          "health": 2
         },
         {
           "id": 335,
@@ -2967,7 +2967,7 @@
             {
               "hostname": "uk-029.whiskergalaxy.com",
               "weight": 1,
-              "health": 1,
+              "health": 2,
               "ips": [
                 "138.199.31.129",
                 "138.199.31.130",
@@ -2977,7 +2977,7 @@
             {
               "hostname": "uk-040.whiskergalaxy.com",
               "weight": 1,
-              "health": 1,
+              "health": 3,
               "ips": [
                 "84.17.50.157",
                 "84.17.50.158",
@@ -2987,7 +2987,7 @@
             {
               "hostname": "uk-039.whiskergalaxy.com",
               "weight": 1,
-              "health": 1,
+              "health": 2,
               "ips": [
                 "84.17.50.129",
                 "84.17.50.130",
@@ -2995,7 +2995,7 @@
               ]
             }
           ],
-          "health": 1
+          "health": 2
         },
         {
           "id": 369,
@@ -3673,27 +3673,27 @@
           "link_speed": "10000",
           "nodes": [
             {
-              "hostname": "hk-014.whiskergalaxy.com",
-              "weight": 1,
-              "health": 8,
-              "ips": [
-                "146.70.250.18",
-                "146.70.250.19",
-                "146.70.250.20"
-              ]
-            },
-            {
               "hostname": "hk-016.whiskergalaxy.com",
               "weight": 1,
-              "health": 9,
+              "health": 11,
               "ips": [
                 "146.70.250.2",
                 "146.70.250.3",
                 "146.70.250.4"
               ]
+            },
+            {
+              "hostname": "hk-014.whiskergalaxy.com",
+              "weight": 1,
+              "health": 11,
+              "ips": [
+                "146.70.250.18",
+                "146.70.250.19",
+                "146.70.250.20"
+              ]
             }
           ],
-          "health": 9
+          "health": 11
         },
         {
           "id": 189,
@@ -4554,8 +4554,8 @@
     }
   ],
   "info": {
-    "revision": 29933548,
-    "revision_hash": "27a999a9028849baadcabecdb41782e88e1dcb48",
+    "revision": 29935512,
+    "revision_hash": "87479ecc1fa329ac2db5b018bbcfc9b9dce8b936",
     "changed": 1,
     "fc": 1,
     "pro_datacenters": []
